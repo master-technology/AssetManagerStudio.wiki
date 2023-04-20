@@ -1,5 +1,3 @@
-# Tips
-
 This page shows tips about Unreal.
 
 ## Navigation
