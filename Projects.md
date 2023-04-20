@@ -26,3 +26,5 @@ The project page lists all your projects that the launcher found, if you are mis
 - Cleanup Redirectors = This runs the Unreal Engine code to fix any redirectors.
 - PLEASE SUGGEST ANY OTHER Quick Actions
 
+Notes:
+If the project type is a Fortnite project, it will launch your Unreal for Fortnite engine.  If the project type is Unreal, it will launch either the engine the project is tied to, or your default engine in the event you no longer have that one installed.
