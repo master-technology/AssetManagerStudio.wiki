@@ -1,0 +1,18 @@
+The settings page allows you to change the settings of the application.
+
+## Options
+- **Login to Epic at startup** = this will attempt to login and download any new asset information when you startup the application.
+- **Check version at Startup** = Checks the version for an upgrade at startup (does nothing currently, no upgrade checks are performed)
+- **Show tips at startup** = allows you to enable/disable showing the Unreal tips screen at startup
+- **Exit when Launching** = Exits the launcher when you launch a project or an engine.
+
+## Paths
+NOTE: You can use a "|" (pipe) symbol to separate multiple paths for the Launcher to check for projects, engines, and vaults.
+- **Base project path(s)** = This is typically the parent directory to all your projects, it will check the sub-directories any projects
+- **Base Unreal path(s)** =  This is typically the parent directory where you store your Unreal (or Fortnite) engines.
+- **Vault Path(s)** = This is typically any parent paths you want considered to hold vault items.  Not only can you link it to the epic or other launcher paths, but you can have custom paths for your own downloaded assets from any other providers.
+
+### Closing the dialog
+- **Save** = Saves the data
+- **Escape** = Cancel any changes
+- **X** in right corner = Cancel any changes
