@@ -5,6 +5,8 @@ The settings page allows you to change the settings of the application.
 - **Check version at Startup** = Checks the version for an upgrade at startup (does nothing currently, no upgrade checks are performed)
 - **Show tips at startup** = allows you to enable/disable showing the Unreal tips screen at startup
 - **Exit when Launching** = Exits the launcher when you launch a project or an engine.
+- **Compile Plugins when Installing** = This will re-compile the plugin for the engine you are installing it into.
+- **Delete extra vault platforms** = This will delete any **Build** and **Intermediates** for the other platforms plugins in your vault.
 
 ## Paths
 NOTE: You can use a "|" (pipe) symbol to separate multiple paths for the Launcher to check for projects, engines, and vaults.
