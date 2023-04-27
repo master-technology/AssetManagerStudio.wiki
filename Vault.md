@@ -17,7 +17,8 @@ A typical vault item looks like this:
 - **Right mouse click** = Context menu
 
 ### Context Menu
-- **Create project** = Shows up on any project based assets
+- **Create project** = Shows up on any project based assets, will create a new project from this asset.
+- **Rebuild for Default engine** = Shows up on Plugins, this will allow you to build this for your current default Unreal engine.
 - **Delete from Vault** = Delete this asset
 - **Jump to** = Open this item in explorer.
 
