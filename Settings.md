@@ -9,10 +9,12 @@ The settings page allows you to change the settings of the application.
 - **Delete extra vault platforms** = This will delete any **Build** and **Intermediates** for the other platforms plugins in your vault.  Having this enabled will also tell the download system to NOT download any other platform **Build** and **Intermediates**.
 
 ## Paths
-NOTE: You can use a "|" (pipe) symbol to separate multiple paths for the Launcher to check for projects, engines, and vaults.
 - **Base project path(s)** = This is typically the parent directory to all your projects, it will check the sub-directories any projects
 - **Base Unreal path(s)** =  This is typically the parent directory where you store your Unreal (or Fortnite) engines.
 - **Vault Path(s)** = This is typically any parent paths you want considered to hold vault items.  Not only can you link it to the epic or other launcher paths, but you can have custom paths for your own downloaded assets from any other providers.
+NOTE: You can use a "|" (pipe) symbol to separate multiple paths for the Launcher to check for projects, engines, and vaults.  We recommend that this is the PARENT path (i.e. the name of the folder which contains all your content of that type).
+
+
 
 ### Closing the dialog
 - **Save** = Saves the data
