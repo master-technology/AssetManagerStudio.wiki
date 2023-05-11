@@ -1,7 +1,7 @@
 The settings page allows you to change the settings of the application.
 
 ## Options
-- **Login to Epic at startup** = this will attempt to login and download any new asset information when you startup the application.
+- **Login to Epic at startup** = this will attempt to login and download any new asset information when you startup the application.  This is recommended to stay enabled so that your asset list can stay up to date.  It does NOT slow down startup.
 - **Check version at Startup** = Checks the version for an upgrade at startup
 - **Show tips at startup** = allows you to enable/disable showing the Unreal tips screen at startup
 - **Exit when Launching** = Exits the launcher when you launch a project or an engine.
