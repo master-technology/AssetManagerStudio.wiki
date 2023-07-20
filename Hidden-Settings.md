@@ -5,7 +5,7 @@
 - **CUSTOM_ASSET_SUBDIRECTORY** = (none) Allows you to download any asset packs into a subdirectory under the project **Content** directory.
 
 To see what these values are you can do:
-`unreal-launcher GET <setting>`
+`asset-manager-studio GET <setting>`
 
 To change the value you can do:
-`unreal-launcher SET <setting> <value>`
+`asset-manager-studio SET <setting> <value>`
