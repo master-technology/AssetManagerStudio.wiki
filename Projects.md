@@ -24,6 +24,7 @@ The project page lists all your projects that the launcher found, if you are mis
 
 ## Quick Actions Menu
 - Cleanup Redirectors = This runs the Unreal Engine code to fix any redirectors.
+- Create Shortcut = Creates a Dock shortcut to open this project using it's engine.
 - PLEASE SUGGEST ANY OTHER Quick Actions
 
 Notes:
