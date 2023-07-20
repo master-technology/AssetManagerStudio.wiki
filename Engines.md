@@ -21,6 +21,7 @@ The engine items look like these:
 ### Context Menu
 - **Set as Default** = Makes this the default Unreal engine, Fortnite engine cannot be made default since it only works for Fortnite project
 - **Launch** = Launch this engine
+- **Create Shortcut** = Creates a Dock shortcut (Linux Only)
 - **Uninstall** = Uninstall this engine
 - **Jump To** = Opens Explorer in this specific engines folder.
 
