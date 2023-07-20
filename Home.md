@@ -10,7 +10,7 @@ This provides help for the Asset Manager Studio, please feel free to open issues
 - [Engines Tab](https://github.com/master-technology/AssetManagerStudio/wiki/Engines)
 - [Vault Tab](https://github.com/master-technology/AssetManagerStudio/wiki/Vault)
 
-# Misc
+### Misc
 - [Hidden Settings](https://github.com/master-technology/AssetManagerStudio/wiki/Hidden-Settings)
 - [Other Notes](https://github.com/master-technology/AssetManagerStudio/wiki/Other-Notes)
 
