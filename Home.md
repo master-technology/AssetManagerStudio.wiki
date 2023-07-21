@@ -3,12 +3,13 @@ Welcome to the Asset Manager Studio wiki!
 This provides help for the Asset Manager Studio, please feel free to open issues for features or issues you may have.
 
 ### Screens
-- [Settings](https://github.com/master-technology/AssetManagerStudio/wiki/Settings)
-- [Tips](https://github.com/master-technology/AssetManagerStudio/wiki/Tips)
-- [Projects Tab](https://github.com/master-technology/AssetManagerStudio/wiki/Projects)
-- [Assets Tab](https://github.com/master-technology/AssetManagerStudio/wiki/Assets)
-- [Engines Tab](https://github.com/master-technology/AssetManagerStudio/wiki/Engines)
-- [Vault Tab](https://github.com/master-technology/AssetManagerStudio/wiki/Vault)
+- [Settings Screen](https://github.com/master-technology/AssetManagerStudio/wiki/Settings)
+- [Tips Screen](https://github.com/master-technology/AssetManagerStudio/wiki/Tips)
+- Main Screen
+  - [Projects Tab](https://github.com/master-technology/AssetManagerStudio/wiki/Projects)
+  - [Assets Tab](https://github.com/master-technology/AssetManagerStudio/wiki/Assets)
+  - [Engines Tab](https://github.com/master-technology/AssetManagerStudio/wiki/Engines)
+  - [Vault Tab](https://github.com/master-technology/AssetManagerStudio/wiki/Vault)
 
 ### Misc
 - [Hidden Settings](https://github.com/master-technology/AssetManagerStudio/wiki/Hidden-Settings)
