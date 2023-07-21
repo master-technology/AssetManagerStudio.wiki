@@ -13,4 +13,4 @@ This provides help for the Asset Manager Studio, please feel free to open issues
 ### Misc
 - [Hidden Settings](https://github.com/master-technology/AssetManagerStudio/wiki/Hidden-Settings)
 - [Other Notes](https://github.com/master-technology/AssetManagerStudio/wiki/Other-Notes)
-
+- [Windows OS specific tidbits](https://github.com/master-technology/AssetManagerStudio/wiki/Windows)
