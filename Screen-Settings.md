@@ -8,6 +8,7 @@ The settings page allows you to change the settings of the application.
 - **Compile Plugins when Installing** = This will re-compile the plugin for the engine you are installing it into.
 - **Delete extra vault platforms** = This will delete any **Build** and **Intermediates** for the other platforms plugins in your vault.  Having this enabled will also tell the download system to NOT download any other platform **Build** and **Intermediates**.
 - **Selection Mode** - Allows you to select text inside the asset, vault, project, engine details information screens.
+- **Download Threads** - The number of files that can be downloaded from an asset at one time.
 
 ## Paths
 - **Base project path(s)** = This is typically the parent directory to all your projects, it will check the sub-directories any projects
